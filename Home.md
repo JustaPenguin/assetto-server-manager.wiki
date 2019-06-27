@@ -1,6 +1,8 @@
-Welcome to the assetto-server-manager wiki!
+Welcome to the assetto-server-manager wiki! You can find the current pages in the wiki to the right hand side of this message!
 
-**Advanced Server Setup**
+For support, visit:
 
-* Multi-server setup
-* ACServer.exe Logging
+* [Discord](https://discordapp.com/invite/6DGKJzB)
+* [RaceDepartment](https://www.racedepartment.com/threads/ac-server-manager.165662/)
+
+Or [create an issue](https://github.com/cj123/assetto-server-manager/issues/new).
