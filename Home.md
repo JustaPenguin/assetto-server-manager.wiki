@@ -1,4 +1,4 @@
-Welcome to the assetto-server-manager wiki! You can find the current pages in the wiki to the right hand side of this message!
+Welcome to the Assetto Corsa Server Manager wiki! You can find the current pages in the wiki to the right hand side of this message!
 
 For support, visit:
 
