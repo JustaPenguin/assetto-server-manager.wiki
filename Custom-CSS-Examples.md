@@ -104,7 +104,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 
 ## Make your own!
 
-You can easily make your own colored CSS with the following snippet of SCSS:
+You can easily make your own colored CSS with the following snippet of SCSS, and then compile it using an online SCSS to CSS compiler such as [sass.js.org](https://sass.js.org/):
 
 ```scss
 $base-color: #EE9A17;
