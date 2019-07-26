@@ -14,7 +14,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
   border-color: #c47d0e !important;
 }
 
-.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item) {
+.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item):not(.text-white):not(.text-danger):not(.fc-event) {
   color: #EE9A17 !important;
 }
 
@@ -39,7 +39,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
   border-color: #a10000 !important;
 }
 
-.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item) {
+.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item):not(.text-white):not(.text-danger):not(.fc-event) {
   color: #D40000 !important;
 }
 
@@ -64,7 +64,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
   border-color: #306005 !important;
 }
 
-.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item) {
+.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item):not(.text-white):not(.text-danger):not(.fc-event) {
   color: #489107 !important;
 }
 
@@ -89,7 +89,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
   border-color: #3412ff !important;
 }
 
-.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item) {
+.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item):not(.text-white):not(.text-danger):not(.fc-event) {
   color: #6045FF !important;
 }
 
@@ -119,7 +119,7 @@ $border-color: darken($base-color, 10%);
   border-color: $border-color !important;
 }
 
-.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item) {
+.text-primary, a:not(.btn):not(.nav-link):not(.navbar-brand):not(.dropdown-item):not(.text-white):not(.text-danger):not(.fc-event) {
   color: $base-color !important;
 }
 
