@@ -1,3 +1,5 @@
+Server name templates make use of [golang's templating language](https://golang.org/pkg/text/template/).
+
 Default
 -------
 
