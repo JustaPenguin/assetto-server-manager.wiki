@@ -7,8 +7,8 @@ Default
 {{ .ServerName }} - {{ .EventName }}
 ```
 
-Alternative Default
--------------------
+Alternative
+-----------
 
 ```
 {{ .ServerName }} | {{ .EventName }}
