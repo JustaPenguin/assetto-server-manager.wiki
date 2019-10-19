@@ -5,12 +5,12 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 ## Papaya ![#EE9A17](https://placehold.it/15/EE9A17/000000?text=+) `#EE9A17`
  
 ```css
-.bg-primary, .btn-primary, .badge-primary, .border-primary {
+.bg-primary, .btn-primary, .badge-primary {
   background-color: #EE9A17 !important;
   border-color: #c47d0e !important;
 }
 
-.navbar.bg-primary {
+.navbar.bg-primary, .border-primary {
   border-color: #c47d0e !important;
 }
 
@@ -30,12 +30,12 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 ## Rosso Corsa ![#D40000](https://placehold.it/15/D40000/000000?text=+) `#D40000`
 
 ```css
-.bg-primary, .btn-primary, .badge-primary, .border-primary {
+.bg-primary, .btn-primary, .badge-primary {
   background-color: #D40000 !important;
   border-color: #a10000 !important;
 }
 
-.navbar.bg-primary {
+.navbar.bg-primary, .border-primary {
   border-color: #a10000 !important;
 }
 
@@ -55,12 +55,12 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 ## Limeade ![#489107](https://placehold.it/15/489107/000000?text=+) `#489107`
 
 ```css
-.bg-primary, .btn-primary, .badge-primary, .border-primary {
+.bg-primary, .btn-primary, .badge-primary {
   background-color: #489107 !important;
   border-color: #306005 !important;
 }
 
-.navbar.bg-primary {
+.navbar.bg-primary, .border-primary {
   border-color: #306005 !important;
 }
 
@@ -80,12 +80,12 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 ## Electric Violet ![#6045FF](https://placehold.it/15/6045FF/000000?text=+) `#6045FF`
 
 ```css
-.bg-primary, .btn-primary, .badge-primary, .border-primary {
+.bg-primary, .btn-primary, .badge-primary {
   background-color: #6045FF !important;
   border-color: #3412ff !important;
 }
 
-.navbar.bg-primary {
+.navbar.bg-primary, .border-primary {
   border-color: #3412ff !important;
 }
 
@@ -110,12 +110,12 @@ You can easily make your own colored CSS with the following snippet of SCSS, and
 $base-color: #EE9A17; /* enter your color here! */
 $border-color: darken($base-color, 10%);
 
-.bg-primary, .btn-primary, .badge-primary, .border-primary {
+.bg-primary, .btn-primary, .badge-primary {
   background-color: $base-color !important;
   border-color: $border-color !important;
 }
 
-.navbar.bg-primary {
+.navbar.bg-primary, .border-primary {
   border-color: $border-color !important;
 }
 
