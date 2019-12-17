@@ -1,4 +1,3 @@
-# RESULTS
 ## Lists of results
 You can consult the list of the results of your sessions in the **RESULTS** page.
 
