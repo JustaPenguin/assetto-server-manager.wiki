@@ -2,7 +2,7 @@
 
 ## What is ACSR?
 
-[Assetto Corsa Skill Rating](https://acsr.assettocorsaservers.com) is a new service for organising and taking part in Championships through Assetto Corsa Server Manager. When you set up a Championship in Server Manager, you will be given the option to "Export to Assetto Corsa Skill Ratings". This publishes your Championship to the [ACSR Championships List](https://acsr.assettocorsaservers.com/championships) page, so that drivers can find your Championship and sign up to it!
+[Assetto Corsa Skill Ratings](https://acsr.assettocorsaservers.com) is a new service for organising and taking part in Championships through Assetto Corsa Server Manager. When you set up a Championship in Server Manager, you will be given the option to "Export to Assetto Corsa Skill Ratings". This publishes your Championship to the [ACSR Championships List](https://acsr.assettocorsaservers.com/championships) page, so that drivers can find your Championship and sign up to it!
 
 ACSR requires  Server Manager Premium. Follow the instructions in Server Manager to upgrade!
 
