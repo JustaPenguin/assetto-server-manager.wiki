@@ -1,5 +1,7 @@
 This Wiki entry guides you through setting up Assetto Server Manager to output individual log files when acServer is run. This is done by leveraging the `executable_path` option in Server Manager's `config.yml`.
 
+**Note: as of Server Manager v1.7.3, this feature is built into Server Manager and enabled by default! Configure Logging under the miscellaneous header in the Server Options!**
+
 ## Windows
 
 On most Assetto Corsa Server installations, you will already have an `acServer.bat` file in the same folder as acServer.exe. If you do not have this file, you can create it with the contents below:
