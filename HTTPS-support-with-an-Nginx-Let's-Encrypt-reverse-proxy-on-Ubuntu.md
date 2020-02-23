@@ -23,7 +23,7 @@ server {
   listen 80;
   listen [::]:80;
 
-  server_name your.domain.here;
+  server_name your.server.here;
   client_max_body_size 256m;
 
   location / {
