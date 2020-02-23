@@ -1,4 +1,4 @@
-These instructions have been tested on a DigitalOcean droplet running Ubuntu 18.04, with Assetto Server Manager 1.7.3-1 (Premium) installed.
+These instructions have been tested on a DigitalOcean droplet running Ubuntu 18.04, with Assetto Server Manager 1.7.3 (Premium) installed.
 
 ## Prerequisites/Assumptions:
 - A modern Ubuntu (or similar) host, running Assetto Server Manager
