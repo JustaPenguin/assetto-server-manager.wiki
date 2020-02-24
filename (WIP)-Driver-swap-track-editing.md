@@ -47,7 +47,7 @@ We want to move the line before the first pit position:
 
 You can now close 3DSimED3!
 
-2 - Create the new layout
+## 2 - Create the new layout
 
 - In the track folder, copy ``models.ini`` and paste it in the same folder, then change its name to ``models_<your_kn5_name>.ini``. For my example it will be ``models_imola_driver_swap.ini``
 
@@ -59,15 +59,15 @@ Example :
 
 - In the ui folder, create a new folder with the same name than the kn5, it must contain: 
 
-- outline.png
-- preview.png
-- ui_track.json (copy the original and edit it the way you like)
+    - outline.png
+    - preview.png
+    - ui_track.json (copy the original and edit it the way you like)
 
 - Back in the track folder, create a new folder again with the name of the kn5, and copy inside the following files and folders (from the folder of the original kn5 that you started with): 
 
-- ai
-- data
-- map.png
+    - ai
+    - data
+    - map.png
 
 Finished! You can test you new layout in Assetto Corsa, check your timer to see if your start line is in the right position!
 
