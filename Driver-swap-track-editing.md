@@ -19,7 +19,7 @@ The start line objects we want to move are ``AC_TIME_0_L`` and ``AC_TIME_0_R``
 
 We want to move the line before the first pit position: 
 
-- Right click on the position you want to move the object and click ``Memorize YXZ``
+- Right click on the position you want to move the object and click ``Memorize YXZ``. Note, for the `AC_TIME_0_L` object, you should choose a position on the far left of the track. For the `AC_TIME_0_R` object you should choose a position on the far right of the track. **Make sure that the line between these two positions spans the width of the pitlane and all drivable areas of the track (so for example if a driver is off to the far left of the track they still get a lap time)**
 
 ![](https://imgshare.io/images/2020/02/23/2.jpg)
 
