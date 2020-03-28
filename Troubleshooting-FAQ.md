@@ -57,3 +57,7 @@ You probably need to make the manager "Open" so that Simresults can access the r
 #### How do I use the "Download Missing Content" button in Content Manager?
 
 For that button to work you need to add the download link for the content on the page for the track/car (go to content -> tracks/cars and setups and then find the specific track/car you want to add the link for) and then add the download link to the Download URL field in the Metadata section. Some download links will work better than others (I know for sure that Mega and similar sites work well), but if the site requires login (like RD) then it's a bit less seamless.
+
+#### I reuploaded some content and added a layout/modified something to do with the content, but it's still showing the old data!
+
+Try clearing your browser cache, Server Manager caches data extensively to help with page load performance. This can affect certain things to do with content such as layouts and pit boxes when uploading updated versions.
