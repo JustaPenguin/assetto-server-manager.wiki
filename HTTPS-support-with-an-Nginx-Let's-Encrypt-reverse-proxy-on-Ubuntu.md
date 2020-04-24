@@ -1,3 +1,5 @@
+_N.B. Since [version 1.7.4](https://github.com/JustaPenguin/assetto-server-manager/blob/master/CHANGELOG.md#v174), Assetto Server Manager is capable of natively handling TLS. This page is only useful if you need to maintain the server behind a proxy for any reason._
+
 These instructions have been tested on a DigitalOcean droplet running Ubuntu 18.04, with Assetto Server Manager 1.7.3 (Premium) installed.
 
 ## Prerequisites/Assumptions:
