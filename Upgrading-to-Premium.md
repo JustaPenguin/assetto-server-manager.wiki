@@ -1,5 +1,3 @@
-### Upgrading to Premium
-
 First of all, thank you very much for considering the upgrade to the premium version of Server Manager, every purchase helps us develop new great features and is very appreciated!
 
 If you upgrade you'll get access to a download of the premium version of the manager, and there are a few different ways to upgrade, I'm going to go through those methods in this guide!
