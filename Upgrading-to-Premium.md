@@ -9,7 +9,7 @@ On Windows, we recommend something like Visual Studio Code or Notepad++ for edit
 If you have any problems, please don't hesitate to ask questions in one of the following places:
 
 - https://discordapp.com/invite/6DGKJzB
-- GitHub: https://github.com/cj123/assetto-server-manager/issues
+- GitHub: https://github.com/justapenguin/assetto-server-manager/issues
 - Race Department Support thread: https://www.racedepartment.com/threads/ac-server-manager.165662/
 
 #### 1. Single Server - Clean Install
