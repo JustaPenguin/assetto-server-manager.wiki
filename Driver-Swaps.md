@@ -2,7 +2,7 @@ As of v1.7.5 Server Manager supports driver swaps, this guide will go through ho
 
 First of all you need to make sure that your track is compatible with driver swaps, the start/finish line *needs* to be before/after all of the pit boxes! If it isn't compatible by default, there is a guide to convert existing tracks [here](https://github.com/JustaPenguin/assetto-server-manager/wiki/Driver-swap-track-editing).
 
-Now you can start setting up your event! First you need to configure your entrants with each driver guid included in the format <guid1>;<guid2>, as seen in the example below.
+Now you can start setting up your event! First you need to configure your entrants with each driver guid included in the format ``guid1``;``guid2``, as seen in the example below.
 
 ![Driver Swap Entrant](https://i.imgur.com/97KOA4W.png)
 
