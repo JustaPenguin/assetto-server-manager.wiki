@@ -6,7 +6,7 @@ Some tracks in AC don't report cuts to the server properly in race sessions. Thi
 
 2) Some tracks are missing certain surfaces from ``surfaces.ini`` that should be there. I have no idea why these surfaces register cuts in practice/qualifying by default, but for races they need adding! Have a look at the example below for more details on this and how to find these surfaces.
 
-I'm going to go through the process of fixing a track for cuts in a race session (on a server), lets have a look at Nurburgring Sprint B. First I'm going to have a look at the ``surfaces.ini`` file and replace any instances of ``BLACK_FLAG_TIME=0`` with ``BLACK_FLAG_TIME=1``. There were a few that had this issue! Here is an example:
+I'm going to go through the process of fixing a track for cuts in a race session (on a server), lets have a look at Nurburgring Sprint B. First I'm going to have a look at the ``surfaces.ini`` file and replace any instances of ``BLACK_FLAG_TIME=0`` with ``BLACK_FLAG_TIME=5``. There were a few that had this issue! Here is an example:
 
 ```ini
 [SURFACE_5]
