@@ -32,6 +32,8 @@ Now I'm going to boot the game and look around for any surfaces that it looks li
 
 And at the first corner we find our first offender! This bit of grass has the mesh ``GRASS`` set to it (you can ignore the numbers here), and is an obvious place to try and cut the track. ``GRASS`` is missing completely from the default ``surfaces.ini`` file (and most corners have this mesh on the inside!), so we need to add it.
 
+**Please note** that using the "mesh" name here is an assumption, the mesh name may not always match the surface name but it usually does! If the mesh name doesn't work try the material name, and if that doesn't work unfortunately I think your best guess is the only option (for example Mugello has all sorts of odd names for the grass mesh/material, but the surface is called ``GRASS`` as it usually is).
+
 ```ini
 [SURFACE_10]
 KEY=GRASS
