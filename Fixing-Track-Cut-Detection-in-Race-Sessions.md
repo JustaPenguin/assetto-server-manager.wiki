@@ -82,7 +82,7 @@ It's important to note that when I add a new surface I'm incrementing the surfac
 
 And that's it! All cuts around the Nurburgring Sprint B track are now properly reported in race sessions! I'll pop the full final ``surfaces.ini`` file below for this track.
 
-**If you want to modify a track like this you need to then share the updated surfaces.ini file with your drivers!** I'd actually suggest making a copy of the track, renaming it (rename the main folder, the main kn5 file and any models.ini files to point at the new kn5 name) and then sharing that! That way your drivers don't need to worry about making backups of their ``surface.ini`` files in order to play on other servers.
+**If you want to modify a track like this you need to then share the updated ``surfaces.ini`` file with your drivers!** I'd actually suggest making a copy of the track, renaming it (rename the main folder, the main kn5 file and any models.ini files to point at the new kn5 name) and then sharing that! That way your drivers don't need to worry about making backups of their ``surface.ini`` files in order to play on other servers.
 
 Full fixed file:
 
