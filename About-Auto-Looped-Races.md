@@ -8,4 +8,6 @@ First, create a Custom Race. Once you have created the race, you can go to the C
 
 Auto Looped races will start when there are no other events running on the server. If you manually start an Auto Looped race, the server treats it like starting a normal event, so the Auto Loop will not advance to the next race when the current one has finished if the current race has "Loop Mode" enabled in the Custom Race configuration.
 
+You can force auto looped races to move on to the next race by setting the "Force Stop Time" option to some value in the Custom Race config of each looped race. Then after x minutes the server will forcibly stop and move on to the next session in the loop even if the current session hasn't finished.
+
 It can take up to 30 seconds for an Auto Looped race to start after a previous event has finished, or after Server Manager has started.
