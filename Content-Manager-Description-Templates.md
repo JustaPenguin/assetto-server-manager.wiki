@@ -38,7 +38,7 @@ Another example is:
 Discord Notifications
 -------
 
-Discord Notification Templates also have access to anye elements inside the [CurrentRaceConfig](https://github.com/cj123/assetto-server-manager/blob/32130fb4308a4bf8a65de4f7b2e0ac3222152335/config_ini.go#L197) struct and the [GlobalServerConfig](https://github.com/cj123/assetto-server-manager/blob/32130fb4308a4bf8a65de4f7b2e0ac3222152335/config_ini.go#L141) struct (click the links for details). They also have access to the following custom variables:
+Discord Notification Templates also have access to any elements inside the [CurrentRaceConfig](https://github.com/cj123/assetto-server-manager/blob/32130fb4308a4bf8a65de4f7b2e0ac3222152335/config_ini.go#L197) struct and the [GlobalServerConfig](https://github.com/cj123/assetto-server-manager/blob/32130fb4308a4bf8a65de4f7b2e0ac3222152335/config_ini.go#L141) struct (click the links for details). They also have access to the following custom variables:
 
 * ServerName
 * EventName
@@ -49,3 +49,15 @@ Discord Notification Templates also have access to anye elements inside the [Cur
 * CarList
 
 All of these variables are used in the default templates so you can see how they work!
+
+In v2.1.4 and onwards you can access elements inside [SessionResults](https://github.com/JustaPenguin/assetto-server-manager/blob/32130fb4308a4bf8a65de4f7b2e0ac3222152335/results.go#L24) if the Results boolean is true.
+
+If you have modified the Discord Notification Message prior to updating to v2.1.4 then the default results section of the template will not be shown, so you can also find it here:
+
+```
+{{ if .Results }}
+  {{ with .BaseURL }}[{{ $.SessionResults.Type.String }} Results]({{ . }}results/{{ $.SessionResults.SessionFile }})
+  {{ else }}{{ range $i, $result := .SessionResults.Result }}{{ add 1 $i }}{{ ordinal (add 1 $i) }}: {{ $result.DriverName }}{{ end }}
+  {{ end }}
+{{ end }}
+```
