@@ -50,6 +50,10 @@ Discord Notification Templates also have access to any elements inside the [Curr
 
 All of these variables are used in the default templates so you can see how they work!
 
+
+***
+
+
 In v2.1.4 and onwards you can access elements inside [SessionResults](https://github.com/JustaPenguin/assetto-server-manager/blob/32130fb4308a4bf8a65de4f7b2e0ac3222152335/results.go#L24) if the Results boolean is true.
 
 If you have modified the Discord Notification Message prior to updating to v2.1.4 then the default results section of the template will not be shown, so you can also find it here:
