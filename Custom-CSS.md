@@ -1,8 +1,48 @@
+Custom CSS can be used to change the styling of anything you like in the Manager, but it does require a bit of html/css knowledge to use.
+
+For example to add an icon in place of your Server Name you could use something along these lines:
+
+```css
+.navbar-brand {
+    background-image: url(https://emperorservers.com/static/img/icon.png) !important;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-right: -86px;
+    color: transparent !important;
+}
+```
+
+That will set the navbar brand to the image at the URL, hide the server name text and move the navbar along so there isn't a gap, resulting in this:
+
+![icon in navbar example](https://i.imgur.com/umvh71B.png)
+
+You can do this to change most things, usually the best approach is to right click then "inspect" whatever you want to change on the page, for example the background of the chat container on the live timings page, you'd see this html in the inspect window:
+
+```html
+<div class="card card-body mt-2" id="chat-container">
+    <div class="card-text chat-message-template"><span id="chat-message-sender" class="chat-message-sender"></span>Game chat!</div>
+</div>
+```
+
+You can target the ``chat-container`` with custom css to change how it looks. Say you wanted to make the background orange you would add this to the Custom CSS input (IDs are targeted with the hash symbol, classes are targeted with the full stop symbol):
+
+```css
+#chat-container {
+    background: orange;
+}
+```
+
+I won't go in to more detail on html/css here, but it should be quite easy to learn enough to get started by searching online!
+
+***
+
+# Examples
+
 Below you can find some examples of Custom CSS. Feel free to use any that you like the look of, or edit this page with your own examples!
 
-# Colors
+## Colors
 
-## Papaya ![#EE9A17](https://placehold.it/15/EE9A17/000000?text=+) `#EE9A17`
+### Papaya ![#EE9A17](https://placehold.it/15/EE9A17/000000?text=+) `#EE9A17`
  
 ```css
 .bg-primary, .btn-primary, .badge-primary, .dropdown-item:hover, .dropdown-item:focus {
@@ -27,7 +67,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 }
 ```
 
-## Rosso Corsa ![#D40000](https://placehold.it/15/D40000/000000?text=+) `#D40000`
+### Rosso Corsa ![#D40000](https://placehold.it/15/D40000/000000?text=+) `#D40000`
 
 ```css
 .bg-primary, .btn-primary, .badge-primary, .dropdown-item:hover, .dropdown-item:focus {
@@ -52,7 +92,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 }
 ```
 
-## Limeade ![#489107](https://placehold.it/15/489107/000000?text=+) `#489107`
+### Limeade ![#489107](https://placehold.it/15/489107/000000?text=+) `#489107`
 
 ```css
 .bg-primary, .btn-primary, .badge-primary, .dropdown-item:hover, .dropdown-item:focus {
@@ -77,7 +117,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 }
 ```
 
-## Electric Violet ![#6045FF](https://placehold.it/15/6045FF/000000?text=+) `#6045FF`
+### Electric Violet ![#6045FF](https://placehold.it/15/6045FF/000000?text=+) `#6045FF`
 
 ```css
 .bg-primary, .btn-primary, .badge-primary, .dropdown-item:hover, .dropdown-item:focus {
@@ -102,7 +142,7 @@ Below you can find some examples of Custom CSS. Feel free to use any that you li
 }
 ```
 
-## Make your own!
+### Make your own!
 
 You can easily make your own colored CSS with the following snippet of SCSS, and then compile it using an online SCSS to CSS compiler such as [sass.js.org](https://sass.js.org/):
 
