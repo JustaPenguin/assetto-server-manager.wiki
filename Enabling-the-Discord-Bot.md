@@ -33,9 +33,9 @@ Now we can add the bots info to your Server Manager instance!
 Now you just need to invite the bot to your server!
 
 1. Go back to the Bot page where you got the Bot user token from
-2. Go to the OAuth2 tab
+2. Go to URL Generator under the OAuth2 tab
 3. Tick the ``bot`` checkbox under ``scopes``
-4. Tick the permissions required for the bot. It definitely needs to be able to View Channels, Embed Links and Send Messages. You may also want it to be able to Manage Roles if you followed the optional steps to enable users to subscribe to a role via the bot
+4. Tick the permissions required for the bot. It definitely needs to be able to `Read Messages/View Channels`, `Embed Links` and `Send Messages`. You may also want it to be able to `Manage Roles` if you followed the optional steps to enable users to subscribe to a role via the bot
 5. Now the resulting URL can be used to add your bot to a server. Copy and paste the URL into your browser, choose a server to invite the bot to, and click “Authorize”
 
 And that's it, you're done! Try starting an event to make sure your bot posts to the channel (it may take a few seconds)
