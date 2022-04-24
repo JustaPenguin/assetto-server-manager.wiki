@@ -10,11 +10,13 @@ When you install Server Manager for the first time it comes with some example ch
 
 Championships can take two main forms, open or closed. After the championship name this is the first choice you need to make in the new championship form.
 
-*Closed championships* (default) require a complete entry list in order to start, this entry list can be created manually or built from a sign up form. If you already know who is taking part in your championship the best method is to close the championship and then manually add each entrants GUID to the entry list. If you want to allow people to sign up to the championship then it's best to turn on the sign up form, which I'll cover in more detail later. 
+*Closed Championships* (default) require a complete entry list in order to start, this entry list can be created manually or built from a sign up form. If you already know who is taking part in your championship the best method is to close the championship and then manually add each entrants GUID to the entry list. If you want to allow people to sign up to the championship then it's best to turn on the sign up form, which I'll cover in more detail later. 
 
-*Open championships* will start without a complete entry list (a list of cars is still required, but the GUID field can be empty), and will add drivers to the championship automatically if they join the server whilst the championship is running. This can let you run championships that anybody can join, but can result in odd championship results, after all there's a good reason you don't see new drivers in F1 every week.
+*Open Championships* will start without a complete entry list (a list of cars is still required, but the GUID field can be empty), and will add drivers to the championship automatically if they join the server whilst the championship is running. This can let you run championships that anybody can join, but can result in odd championship results, after all there's a good reason you don't see new drivers in F1 every week.
 
-*Open championships* also have the option to persist entrants. This means that when a driver joins the server whilst the championship is running they will be permanently added to the entry list, and will lock the slot that they are added to, essentially becoming a locked entrant in the championship.
+*Open Championships* also have the option to persist entrants. This means that when a driver joins the server whilst the championship is running they will be permanently added to the entry list, and will lock the slot that they are added to, essentially becoming a locked entrant in the championship.
+
+If you wish to use the **Race Weekend** system in a Championship, you must use a "Closed Championship" it requires a premade locked entry list. That is described in more detail below.
 
 ### Override Password
 
