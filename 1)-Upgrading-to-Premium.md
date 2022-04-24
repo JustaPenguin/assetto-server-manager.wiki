@@ -17,7 +17,7 @@ These places are not checked often, but useful to search through if you have an 
 * [GitHub Issues](https://github.com/justapenguin/assetto-server-manager/issues)
 * [Race Department Support Thread](https://www.racedepartment.com/threads/ac-server-manager.165662/)
 
-## 1. Single Server - Clean Install
+## Single Server - Clean Install
 
 *Hopefully you've done this before*
 
@@ -42,7 +42,7 @@ If you're not worried about keeping your existing configuration, results, events
 
 6. Party
 
-## 2. Single Server - Keeping Existing Data
+## Single Server - Keeping Existing Data
 
 *The easy way*
 
@@ -52,7 +52,7 @@ If you want to keep existing content, but don't want to run a multi-server setup
 2. Copy the premium ``server-manager.exe`` into your existing manager folder, replacing the old free version
 3. Start the manager, you should be good to go!
 
-## 3. Multi-Server - Clean Install/Keeping Existing Data
+## Multi-Server - Clean Install/Keeping Existing Data
 
 *The fun way*
 
@@ -72,7 +72,7 @@ If you want to update to a multi-server install that's great, it's a really nice
 10. Now you need to go through each of your servers using the server switcher (the server icon in the top right of Server Manager) and set up their settings correctly. Note that each server will need its own ports for TCP Port, UDP Port, HTTP Port and Content Manager Wrapper Port in the Server Options. Be sure to set the server name too, so you can easily identify which server is which!
 
 
-## 4. Multi-Server - Docker 
+## Multi-Server - Docker 
 
 *Advanced users only, probably*
 
