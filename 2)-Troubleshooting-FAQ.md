@@ -93,7 +93,7 @@ Is the error actually server related? There may be a client crash happening duri
 
 Some apps can break and cause a game crash, so it is always worth testing connecting with Python apps disabled in Assetto Corsa. This will not affect any layouts.
 
-## I reuploaded some content and added a layout/modified something to do with the content, but it's still showing the old data!
+## I reuploaded some content to include some updates, but it's still showing the old data!
 
 Try clearing your browser cache, Server Manager caches data extensively to help with page load performance. This can affect certain things to do with content such as layouts and pit boxes when uploading updated versions. The shortcut on most Chromium browsers is "control + shift + R"
 
