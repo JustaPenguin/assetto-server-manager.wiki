@@ -99,7 +99,7 @@ Try clearing your browser cache, Server Manager caches data extensively to help 
 
 ## How do I use the "Download Missing Content" button in Content Manager?
 
-This topic has now been moved to its own [wiki page]().
+This topic has now been moved to its own [wiki page](https://github.com/JustaPenguin/assetto-server-manager/wiki/Sharing-Content-With-Content-Manager-Wrapper).
 
 ## Sol is going crazy! The time is going really fast at the start of a session!
 
