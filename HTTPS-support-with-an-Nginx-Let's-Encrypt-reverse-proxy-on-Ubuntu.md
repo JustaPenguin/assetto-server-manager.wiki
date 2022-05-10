@@ -50,7 +50,13 @@ At this point you should be able to load http://your.server.here/ (without the p
 ## Next we install _Let's Encrypt_ TLS certificates with Certbot
 
 ```
+# if using Ubuntu 18.04 (Bionic)
 sudo apt -y install python-certbot-nginx
+```
+_or_
+```
+# if using Ubuntu 20.04 (Focal)
+sudo apt -y install python3-certbot-nginx
 ```
 
 ### Run the configurator like this, and answer the questions:
