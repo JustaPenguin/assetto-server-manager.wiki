@@ -53,3 +53,53 @@ password to be whatever you have specified in plain text. You will then be promp
 login.
 
 The default admin user cannot be deleted or have its group changed.
+
+Automatic start on Linux:
+-------------------------
+
+If you want the server manager to start automatically when Linux boots, follow these steps. This assumes your version of Linux uses `systemd`, which is [most modern versions](https://en.wikipedia.org/wiki/Systemd#Adoption).
+
+1. Create a file called `/etc/systemd/system/acsm.service`:
+    ```
+     $ sudo editor /etc/systemd/system/acsm.service
+    ```
+    Use the following as contents:
+    ```
+    [Unit]
+    Description=Assetto Corsa Server Manager service
+    After=network.target
+    StartLimitIntervalSec=0
+    [Service]
+    Type=simple
+    Restart=always
+    RestartSec=1
+    User=ac
+    WorkingDirectory=/home/ac/acsm
+    Environment=PATH=/home/ac/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+    ExecStart=/home/ac/acsm/server-manager
+    
+    [Install]
+    WantedBy=multi-user.target
+    ```
+    Make sure to check/change the following things:
+    1. `User`: set this to the username you want the server manager to run under. Typically this is the same user that you installed everything with. For safety, **_NEVER_** use `root` as the user.
+    2. `WorkingDirectory`: set this to the directory in which the server manager is installed.
+    3. `Environment`: change the `/home/ac/bin` part to the directory where you've installed `steamcmd`, if you have.
+    4. `ExecStart`: make sure this is the full absolute path for the binary you want to start. Typically it would be the same directory as used in `WorkingDirectory`, followed by a `/` and then either `server-manager` or `assetto-multiserver-manager`, depending on whether you use the single server or the multi server.
+2. Reload systemd so that the new file will be picked up:
+    ```
+     $ sudo systemctl daemon-reload
+    ```
+3. Start the service:
+    ```
+     $ sudo systemctl start acsm
+    ```
+4. Check the status of the service:
+    ```
+     $ sudo systemctl status acsm
+    ```
+    If you see any errors here, go back to step 1 and double check everything.
+5. Enable the service so that it is started when Linux starts:
+    ```
+     $ sudo systemctl enable acsm
+    ```
