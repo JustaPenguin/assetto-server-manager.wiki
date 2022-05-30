@@ -73,6 +73,7 @@ If you want the server manager to start automatically when Linux boots, follow t
     Type=simple
     Restart=always
     RestartSec=1
+    KillSignal=SIGINT
     User=ac
     WorkingDirectory=/home/ac/acsm
     Environment=PATH=/home/ac/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
